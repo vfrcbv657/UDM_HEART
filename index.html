@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Places</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+
+<header class="header">
+    <a href="feedback.html">
+        <img src="avatar.jpg" class="user-avatar" />
+    </a>
+    <input type="text" class="search" placeholder="Поиск по названию" />
+</header>
+
+<nav class="tabs">
+    <button class="tab active" data-filter="all">Все</button>
+    <button class="tab" data-filter="cinema">Кино</button>
+    <button class="tab" data-filter="theatre">Театры</button>
+    <button class="tab" data-filter="parks">Парки</button>
+    <button class="tab" data-filter="restaurants">Рестораны</button>
+    <button class="tab" data-filter="museums">Музеи</button>
+</nav>
+
+<main class="content">
+
+    <!-- Ресторан Панорама -->
+    <div class="card" data-category="restaurants all">
+        <div class="img-wrapper">
+            <img src="panorama.jpg" />
+            <button class="fav-btn"></button>
+        </div>
+        <div class="card-body">
+            <h3 class="title">Ресторан PANORAMA <img src="star.png" class="sticker" /></h3>
+            <div class="row"><img src="age.png" class="sticker" /> Нет ограничений по возрасту</div>
+            <div class="row"><img src="clock.png" class="sticker" /> 08:00–23:00</div>
+            <div class="row"><img src="geo.png" class="sticker" /> Ижевск, ул. Милиционная, 5</div>
+            <a href="about.html">
+            <button class="more-btn">Подробнее</button>
+            </a>
+        </div>
+    </div>
+
+    <!-- Прочие карточки -->
+    <div class="card" data-category="cinema all">
+        <div class="img-wrapper">
+            <img src="cinema.jpg" />
+            <button class="fav-btn"></button>
+        </div>
+        <div class="card-body">
+            <h3 class="title">Кинотеатр СИНЕМА <img src="star.png" class="sticker" /></h3>
+            <div class="row"><img src="clock.png" class="sticker" /> 10:00–02:00</div>
+            <div class="row"><img src="geo.png" class="sticker" /> ТРЦ Петровский</div>
+            <button class="more-btn">Расписание</button>
+        </div>
+    </div>
+
+    <div class="card" data-category="theatre all">
+        <div class="img-wrapper">
+            <img src="theatre.jpg" />
+            <button class="fav-btn"></button>
+        </div>
+        <div class="card-body">
+            <h3 class="title">Русский драмтеатр <img src="star.png" class="sticker" /></h3>
+            <div class="row"><img src="clock.png" class="sticker" /> Ежедневно</div>
+            <div class="row"><img src="geo.png" class="sticker" /> Ул. Ленина</div>
+            <button class="more-btn">Афиша</button>
+        </div>
+    </div>
+
+    <div class="card" data-category="parks all">
+        <div class="img-wrapper">
+            <img src="park.jpg" />
+            <button class="fav-btn"></button>
+        </div>
+        <div class="card-body">
+            <h3 class="title">Парк Кирова <img src="star.png" class="sticker" /></h3>
+            <div class="row"><img src="clock.png" class="sticker" /> Круглый год</div>
+            <div class="row"><img src="geo.png" class="sticker" /> Ул. Кирова</div>
+            <button class="more-btn">Подробнее</button>
+        </div>
+    </div>
+
+    <div class="card" data-category="museums all">
+        <div class="img-wrapper">
+            <img src="museum.jpg" />
+            <button class="fav-btn"></button>
+        </div>
+        <div class="card-body">
+            <h3 class="title">Нац. музей <img src="star.png" class="sticker" /></h3>
+            <div class="row"><img src="clock.png" class="sticker" /> 10:00–19:00</div>
+            <div class="row"><img src="geo.png" class="sticker" /> Усадьба Кузебая</div>
+            <button class="more-btn">Экспозиции</button>
+        </div>
+    </div>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

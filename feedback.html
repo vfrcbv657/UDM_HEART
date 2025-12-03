@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Отзывы</title>
+    <link rel="stylesheet" href="feedback_style.css">
+</head>
+<body>
+
+<header class="header">
+
+    <!-- Фоновое изображение -->
+    <div class="header-bg">
+        <img src="bg.jpg" alt="">
+    </div>
+
+    <!-- Кнопка назад -->
+    <button class="back-btn" onclick="location.href='index.html'">
+        <img src="back.png">
+    </button>
+
+    <!-- Блок пользователя -->
+    <div class="user-block">
+
+        <img src="avatar.jpg" class="user-avatar">
+
+        <div class="user-info">
+            <h3>Суяков Егор</h3>
+            <p>suyakoooooov@gmail.com</p>
+        </div>
+
+    </div>
+
+</header>
+
+<!-- Вкладки -->
+<div class="tabs">
+    <button class="tab active" data-tab="reviews">Мои отзывы</button>
+    <button class="tab" data-tab="favorite">Избранное</button>
+</div>
+
+<div class="content">
+
+    <!-- ===== ОТЗЫВЫ ===== -->
+    <div id="reviews" class="tab-content active">
+
+        <div class="review-card">
+            <div class="review-header">
+                <span class="place">Русский Драматический Театр</span>
+                <div class="rating">
+                    <img src="star.png" class="rating-star"> 4.6
+                </div>
+            </div>
+            <span class="date">12.03.24</span>
+            <p class="text">
+                Постановка необычная, интересная. Понравилось все!
+                Спасибо артистам – играли великолепно.
+            </p>
+        </div>
+
+        <div class="review-card">
+            <div class="review-header">
+                <span class="place">Мотомузей Кожуховых</span>
+                <div class="rating">
+                    <img src="star.png" class="rating-star"> 5.0
+                </div>
+            </div>
+            <span class="date">05.02.24</span>
+            <p class="text">
+                Очень атмосферное место! Большая коллекция и душевные экскурсоводы.
+            </p>
+        </div>
+
+        <div class="review-card">
+            <div class="review-header">
+                <span class="place">Парк Кирова</span>
+                <div class="rating">
+                    <img src="star.png" class="rating-star"> 4.3
+                </div>
+            </div>
+            <span class="date">20.01.24</span>
+            <p class="text">
+                Хороший парк, особенно зимой. Прокат работает, территория чистая.
+            </p>
+        </div>
+
+    </div>
+
+    <!-- ===== ИЗБРАННОЕ ===== -->
+    <div id="favorite" class="tab-content">
+
+        <div class="card">
+
+            <div class="img-wrapper">
+                <img src="panorama.jpg">
+            </div>
+
+            <div class="card-body">
+
+                <h3 class="title">
+                    Ресторан PANORAMA
+                    <img src="star.png" class="star"> 5.0
+                </h3>
+
+                <div class="info">
+                    <div class="row">
+                        <img src="age.png" class="sticker"> Нет ограничений по возрасту
+                    </div>
+                    <div class="row">
+                        <img src="clock.png" class="sticker">
+                        пн–чт 06:30–23:00; пт 06:30–00:00; сб 08:00–00:00; вс 08:00–23:00
+                    </div>
+                    <div class="row">
+                        <img src="geo.png" class="sticker"> Ижевск, ул. Милиционная, 5
+                    </div>
+                </div>
+
+                <button class="more-btn">Подробнее</button>
+
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="tabs.js"></script>
+
+</body>
+</html>
